@@ -7,7 +7,7 @@ export const workExperience = [
     note:
       'Backed by CityU HK Tech 300, HKUST Entrepreneurship Center, NVIDIA Inception, ElevenLabs, AWS, Google Cloud and Microsoft for Startups.',
     bullets: [
-      'AI Automation & Content Pipeline: Designed and deployed an automated multi-API content pipeline with LLM orchestration and TTS integration, featuring fully automatic video editing, dubbing, subtitle generation, and news/image/video asset sourcing. Implemented a Discord bot for human-in-the-loop review and approval; scaled daily video output 3× through careful rate-limit management, contributing to 110K+ YouTube views and 120+ subscribers within 1.5 months.',
+      'AI Automation & Content Pipeline: Independently designed and deployed a multi-API content pipeline (LLM orchestration, TTS, automated edit/dub/subtitle/asset sourcing) and a Discord bot for human-in-the-loop approval. Owned the system end-to-end; after handoff, another intern operated the bot for day-to-day production. Careful rate-limit management scaled daily output 3×, contributing to 110K+ YouTube views and 120+ subscribers within 1.5 months.',
       '3D Web Development & Frontend: Built and shipped an interactive 3D landing page (starrycraze.com) using Three.js and Next.js, with custom CSS animations and fully responsive UI/UX across devices.',
       'Full-Stack Analytics & i18n: Implemented AI-powered search graph summarization for the internal analytics dashboard and delivered full-stack multilanguage support (Traditional / Simplified Chinese + English).',
       'System Architecture & Documentation: Authored clear technical documentation covering system architecture and automation pipelines, significantly reducing onboarding time for new developers.',
@@ -81,6 +81,7 @@ export const myProjects = [
     category: 'Internship' as ProjectCategory,
     tags: [
       'Internship',
+      'Solo Project',
       'Discord Bot',
       'Human Approval',
       'Video Automation',
@@ -90,7 +91,7 @@ export const myProjects = [
       { src: '/assets/images/discord-logo.png', alt: 'Discord — review and publishing channel (internal UI omitted)' },
     ],
     description:
-      'Internship project at Starrycraze Technology Limited: a Discord bot for entertainment content with human-in-the-loop approval before publishing. The pipeline automates video editing, dubbing, subtitles, and sourcing news / images / video, plus a virtual host layer. Drove 110K+ YouTube views and 125 subscribers organically within 1.5 months.',
+      'Solo-built at Starrycraze Technology Limited: an end-to-end Discord content bot with human-in-the-loop approval. I designed and shipped the multi-API pipeline — automated editing, dubbing, subtitles, news/image/video sourcing, and a virtual host layer. After launch, the bot was adopted by another intern for day-to-day video production, helping scale output and reach 110K+ YouTube views and 125 subscribers organically within 1.5 months.',
     credentials: null,
     links: [],
   },
