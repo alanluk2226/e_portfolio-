@@ -180,20 +180,21 @@ export const myProjects = [
     ],
   },
 {
-    title:
-      'Investigating Generative Vision AI through Diffusion Models: Image Generation and Inpainting',
+    title: 'Diffusion Models for Image Generation and Inpainting',
     category: 'School' as ProjectCategory,
-    tags: ['School', 'Deep Learning', 'Diffusion Models', 'In progress'],
+    tags: ['School', 'Deep Learning', 'VAE', 'Diffusion Models', 'PyTorch', 'In progress'],
     images: [
       {
         src: '/assets/images/fyp-diffusion-cover.svg',
-        alt: 'Final Year Project cover — Generative Vision AI and Diffusion Models',
+        alt: 'Final Year Project cover — Diffusion Models for Image Generation and Inpainting',
       },
     ],
     description:
-      'Hong Kong Metropolitan University final year project (Sep 2026 – Present). Planned research on generative vision AI with diffusion models, focusing on image generation and inpainting. Work has not started yet — this entry will be updated as experiments, results, and demos become available.',
-    credentials: 'Status: Not started yet · Sep 2026 – Present',
-    links: [],
+      'Final Year Project · Supervisor: Dr. Jimmy REN Sijie. Studying the theory and mathematics of VAEs and diffusion models in PyTorch; completed VAE theory and trained a VAE on MNIST, targeting high-fidelity image generation and inpainting (U-Net, VAEs, diffusion).',
+    credentials: 'Status: In progress · Sep 2026 – Apr 2027 (Expected)',
+    links: [
+      { label: 'GitHub', href: 'https://github.com/alanluk2226/DiffusionModels' },
+    ],
   },
 {
     title: 'WorkHard — Fitness Platform',
